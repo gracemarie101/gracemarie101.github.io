@@ -70,7 +70,9 @@
 
         // TODO 2 - Variable declarations
 
-
+        var points = 0;
+        var positionX = 0;
+        var speed = 10;
 
 
 
@@ -79,10 +81,10 @@
          * Each time it is called, it should move the Box to a new location.
          * If the box drifts off the screen, turn it around!
          */
-        function update() { moveBoxTo(450); // Moves box to x-position 200
-       moveBoxTo(boardWidth); // Moves box to right edge
-
-
+        function update() {
+       moveBoxTo(positionX); 
+        positionX = positionX + speed;
+        // stopped at todo 5 part 3
         
 
           
@@ -95,7 +97,10 @@
          * - increase the speed
          * - move the box to the left side of the screen.
          */
-        function handleBoxClick() {
+      function handleBoxClick() {
+        positionX = 0;
+        changeBoxText(points);
+        points = points + 1;
 
 
 
